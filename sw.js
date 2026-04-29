@@ -1,15 +1,15 @@
 const CACHE_NAME = 'exploreease-cache-v1';
 const CACHE_URLS = [
-  '/',
-  '/index.html',
-  '/about.html',
-  '/contact.html',
-  '/destinations.html',
-  '/packages.html',
-  '/gallery.html',
-  '/booking.html',
-  '/css/style.css',
-  '/js/script.js'
+  './',
+  './index.html',
+  './about.html',
+  './contact.html',
+  './destinations.html',
+  './packages.html',
+  './gallery.html',
+  './booking.html',
+  './css/style.css',
+  './js/script.js'
 ];
 
 self.addEventListener('install', event => {
@@ -47,6 +47,6 @@ self.addEventListener('fetch', event => {
             return networkResponse;
           });
       })
-      .catch(() => caches.match('/index.html'))
+      .catch(() => caches.match('./index.html'))
   );
 });
